@@ -1,1 +1,71 @@
-<!doctype html><meta charset=utf-8><title>С Днем Рождения, Таня!</title><p>Скоро...</p>
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#071433" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>С Днем Рождения, Таня!</title>
+    <meta property="og:title" content="С Днем Рождения, Таня!" />
+    <meta property="og:image" content="./og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="./media/flag1_video.mp4" as="video" type="video/mp4" />
+    <link rel="preload" href="./targets/flag1.mind" as="fetch" crossorigin />
+    <script type="module" crossorigin src="./assets/index-L0DJLuUv.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DmnmzNTG.css">
+  </head>
+  <body>
+    <div id="ar-container" aria-hidden="true"></div>
+
+    <video
+      id="call-video"
+      src="./media/flag1_video.mp4"
+      playsinline
+      webkit-playsinline
+      loop
+      preload="auto"
+      crossorigin="anonymous"
+    ></video>
+
+    <section id="start-screen" class="overlay">
+      <div class="panel">
+        <h1>С Днем Рождения, Таня!</h1>
+        <p class="lead">
+          Наведите камеру на флаг. Когда он попадёт в кадр, вы получите поздравление
+        </p>
+        <img
+          class="target-preview"
+          src="./preview/flag1_target.png"
+          alt="Флаг, на который нужно навести камеру"
+        />
+        <button id="start-btn" type="button">Включить камеру</button>
+      </div>
+    </section>
+
+    <div id="scan-hint" class="hint hidden" role="status">
+      Наведите камеру на флаг
+    </div>
+
+    <button id="unmute-btn" class="unmute hidden" type="button">Включить звук</button>
+
+    <section id="error-screen" class="overlay hidden">
+      <div class="panel">
+        <h1 id="error-title">Нет доступа к камере</h1>
+        <p id="error-text" class="lead">
+          Разрешите доступ к камере в настройках браузера и обновите страницу.
+          На iPhone: Настройки → Safari → Камера. На Android: значок замка в
+          адресной строке → Разрешения.
+        </p>
+        <button id="retry-btn" type="button">Попробовать снова</button>
+      </div>
+    </section>
+
+  </body>
+</html>
