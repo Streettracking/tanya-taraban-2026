@@ -1,0 +1,1592 @@
+{
+  "source": "https://disk.yandex.ru/d/Vqdn6OlFKw0PKQ",
+  "ordering": "numeric folder order; ids are sequential from 01",
+  "url_format": "<base>/?f=NN",
+  "count": 21,
+  "flags": [
+    {
+      "id": "01",
+      "number": 1,
+      "folder": "2",
+      "slug": "flag_01",
+      "image": "/workspace/flag_batch/src/2/Bazaart_2026-12-30_181805.JPG",
+      "video": "/workspace/flag_batch/src/2/2630286392090266826.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/2/Bazaart_2026-12-30_181805.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/2/2630286392090266826.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 2480,
+        "height": 1748,
+        "stored_width": 2480,
+        "stored_height": 1748,
+        "orientation": 1,
+        "aspect_ratio": 1.4188,
+        "size": 94549,
+        "effective_print_dpi": 300
+      },
+      "crop": {
+        "box": [
+          0.0,
+          0.0,
+          2480.0,
+          1748.0
+        ],
+        "lost_fraction": 0.0
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_01_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_01_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 640,
+        "display_width": 352,
+        "display_height": 640,
+        "rotation": 0,
+        "duration": 25.34,
+        "size": 2275406,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "951/38",
+        "bit_rate": 718360,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_01.mp4",
+      "url_path": "/?f=01",
+      "query": {
+        "f": "01"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 640,
+        "duration": 25.355,
+        "size": 1695043,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 96410,
+        "faststart": true
+      },
+      "folder_name": "2",
+      "image_path": "/workspace/flag_batch/src/2/Bazaart_2026-12-30_181805.JPG",
+      "video_path": "/workspace/flag_batch/src/2/2630286392090266826.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=01"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "folder": "3",
+      "slug": "flag_02",
+      "image": "/workspace/flag_batch/src/3/IMG_6041.JPG",
+      "video": "/workspace/flag_batch/src/3/3641748809955295877.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/3/IMG_6041.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/3/3641748809955295877.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 29658,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_02_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_02_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 624,
+        "display_width": 352,
+        "display_height": 624,
+        "rotation": 0,
+        "duration": 24.0,
+        "size": 2168215,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 722738,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_02.mp4",
+      "url_path": "/?f=02",
+      "query": {
+        "f": "02"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 624,
+        "duration": 24.008,
+        "size": 1390791,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 95832,
+        "faststart": true
+      },
+      "folder_name": "3",
+      "image_path": "/workspace/flag_batch/src/3/IMG_6041.JPG",
+      "video_path": "/workspace/flag_batch/src/3/3641748809955295877.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=02"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "folder": "4",
+      "slug": "flag_03",
+      "image": "/workspace/flag_batch/src/4/IMG_6042.JPG",
+      "video": "/workspace/flag_batch/src/4/5681395895406492496.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/4/IMG_6042.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/4/5681395895406492496.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 24542,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_03_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_03_a5.png",
+      "video_info": {
+        "width": 464,
+        "height": 848,
+        "display_width": 464,
+        "display_height": 848,
+        "rotation": 0,
+        "duration": 32.833333,
+        "size": 6860602,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 1671618,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_03.mp4",
+      "url_path": "/?f=03",
+      "query": {
+        "f": "03"
+      },
+      "web_video_info": {
+        "width": 394,
+        "height": 720,
+        "duration": 32.833333,
+        "size": 5341712,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 96809,
+        "faststart": true
+      },
+      "folder_name": "4",
+      "image_path": "/workspace/flag_batch/src/4/IMG_6042.JPG",
+      "video_path": "/workspace/flag_batch/src/4/5681395895406492496.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=03"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "folder": "5",
+      "slug": "flag_04",
+      "image": "/workspace/flag_batch/src/5/IMG_6043.JPG",
+      "video": "/workspace/flag_batch/src/5/-5016498925041861481.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/5/IMG_6043.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/5/-5016498925041861481.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 14671,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_04_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_04_a5.png",
+      "video_info": {
+        "width": 720,
+        "height": 1280,
+        "display_width": 720,
+        "display_height": 1280,
+        "rotation": 0,
+        "duration": 44.7,
+        "size": 17236312,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "13370/447",
+        "bit_rate": 3084798,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_04.mp4",
+      "url_path": "/?f=04",
+      "query": {
+        "f": "04"
+      },
+      "web_video_info": {
+        "width": 404,
+        "height": 720,
+        "duration": 44.7,
+        "size": 4869550,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 97925,
+        "faststart": true
+      },
+      "folder_name": "5",
+      "image_path": "/workspace/flag_batch/src/5/IMG_6043.JPG",
+      "video_path": "/workspace/flag_batch/src/5/-5016498925041861481.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=04"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "folder": "6",
+      "slug": "flag_05",
+      "image": "/workspace/flag_batch/src/6/IMG_6045.JPG",
+      "video": "/workspace/flag_batch/src/6/3341213716383518816.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/6/IMG_6045.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/6/3341213716383518816.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 40706,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_05_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_05_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 640,
+        "display_width": 352,
+        "display_height": 640,
+        "rotation": 0,
+        "duration": 19.567007,
+        "size": 1828928,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 747759,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_05.mp4",
+      "url_path": "/?f=05",
+      "query": {
+        "f": "05"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 640,
+        "duration": 19.573,
+        "size": 1308018,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 96229,
+        "faststart": true
+      },
+      "folder_name": "6",
+      "image_path": "/workspace/flag_batch/src/6/IMG_6045.JPG",
+      "video_path": "/workspace/flag_batch/src/6/3341213716383518816.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=05"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "folder": "7",
+      "slug": "flag_06",
+      "image": "/workspace/flag_batch/src/7/IMG_6047.JPG",
+      "video": "/workspace/flag_batch/src/7/-2303252624492539732.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/7/IMG_6047.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/7/-2303252624492539732.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 27091,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_06_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_06_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 640,
+        "display_width": 352,
+        "display_height": 640,
+        "rotation": 0,
+        "duration": 39.366667,
+        "size": 3647614,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "34710/1181",
+        "bit_rate": 741259,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_06.mp4",
+      "url_path": "/?f=06",
+      "query": {
+        "f": "06"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 640,
+        "duration": 39.366667,
+        "size": 2822218,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 96210,
+        "faststart": true
+      },
+      "folder_name": "7",
+      "image_path": "/workspace/flag_batch/src/7/IMG_6047.JPG",
+      "video_path": "/workspace/flag_batch/src/7/-2303252624492539732.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=06"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "folder": "8",
+      "slug": "flag_07",
+      "image": "/workspace/flag_batch/src/8/IMG_6049.JPG",
+      "video": "/workspace/flag_batch/src/8/-8237377115718568430.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/8/IMG_6049.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/8/-8237377115718568430.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 36772,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_07_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_07_a5.png",
+      "video_info": {
+        "width": 464,
+        "height": 848,
+        "display_width": 464,
+        "display_height": 848,
+        "rotation": 0,
+        "duration": 26.933333,
+        "size": 5588015,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "12105/404",
+        "bit_rate": 1659806,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_07.mp4",
+      "url_path": "/?f=07",
+      "query": {
+        "f": "07"
+      },
+      "web_video_info": {
+        "width": 394,
+        "height": 720,
+        "duration": 26.933333,
+        "size": 4406267,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 96403,
+        "faststart": true
+      },
+      "folder_name": "8",
+      "image_path": "/workspace/flag_batch/src/8/IMG_6049.JPG",
+      "video_path": "/workspace/flag_batch/src/8/-8237377115718568430.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=07"
+    },
+    {
+      "id": "08",
+      "number": 8,
+      "folder": "9",
+      "slug": "flag_08",
+      "image": "/workspace/flag_batch/src/9/IMG_6051.JPG",
+      "video": "/workspace/flag_batch/src/9/6592366639040959152.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/9/IMG_6051.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/9/6592366639040959152.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 52311,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_08_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_08_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 624,
+        "display_width": 352,
+        "display_height": 624,
+        "rotation": 0,
+        "duration": 58.9,
+        "size": 5420000,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 736162,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_08.mp4",
+      "url_path": "/?f=08",
+      "query": {
+        "f": "08"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 624,
+        "duration": 58.907,
+        "size": 4403177,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80257,
+        "faststart": true
+      },
+      "folder_name": "9",
+      "image_path": "/workspace/flag_batch/src/9/IMG_6051.JPG",
+      "video_path": "/workspace/flag_batch/src/9/6592366639040959152.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=08"
+    },
+    {
+      "id": "09",
+      "number": 9,
+      "folder": "10",
+      "slug": "flag_09",
+      "image": "/workspace/flag_batch/src/10/IMG_6053.JPG",
+      "video": "/workspace/flag_batch/src/10/2803082753900756853.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/10/IMG_6053.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/10/2803082753900756853.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 30739,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_09_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_09_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 640,
+        "display_width": 352,
+        "display_height": 640,
+        "rotation": 0,
+        "duration": 51.033333,
+        "size": 4775078,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 748542,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_09.mp4",
+      "url_path": "/?f=09",
+      "query": {
+        "f": "09"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 640,
+        "duration": 51.036,
+        "size": 3541878,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80324,
+        "faststart": true
+      },
+      "folder_name": "10",
+      "image_path": "/workspace/flag_batch/src/10/IMG_6053.JPG",
+      "video_path": "/workspace/flag_batch/src/10/2803082753900756853.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=09"
+    },
+    {
+      "id": "10",
+      "number": 10,
+      "folder": "11",
+      "slug": "flag_10",
+      "image": "/workspace/flag_batch/src/11/IMG_6055.JPG",
+      "video": "/workspace/flag_batch/src/11/-585168778452830406.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/11/IMG_6055.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/11/-585168778452830406.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 53181,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_10_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_10_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 624,
+        "display_width": 352,
+        "display_height": 624,
+        "rotation": 0,
+        "duration": 69.233333,
+        "size": 6435547,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 743635,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_10.mp4",
+      "url_path": "/?f=10",
+      "query": {
+        "f": "10"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 624,
+        "duration": 69.24,
+        "size": 4177326,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80204,
+        "faststart": true
+      },
+      "folder_name": "11",
+      "image_path": "/workspace/flag_batch/src/11/IMG_6055.JPG",
+      "video_path": "/workspace/flag_batch/src/11/-585168778452830406.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=10"
+    },
+    {
+      "id": "11",
+      "number": 11,
+      "folder": "12",
+      "slug": "flag_11",
+      "image": "/workspace/flag_batch/src/12/IMG_6057.JPG",
+      "video": "/workspace/flag_batch/src/12/7452780867613447833.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/12/IMG_6057.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/12/7452780867613447833.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 43609,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_11_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_11_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 624,
+        "display_width": 352,
+        "display_height": 624,
+        "rotation": 0,
+        "duration": 89.133333,
+        "size": 8247248,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 740216,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_11.mp4",
+      "url_path": "/?f=11",
+      "query": {
+        "f": "11"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 624,
+        "duration": 89.133333,
+        "size": 4456270,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80034,
+        "faststart": true
+      },
+      "folder_name": "12",
+      "image_path": "/workspace/flag_batch/src/12/IMG_6057.JPG",
+      "video_path": "/workspace/flag_batch/src/12/7452780867613447833.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=11"
+    },
+    {
+      "id": "12",
+      "number": 12,
+      "folder": "13",
+      "slug": "flag_12",
+      "image": "/workspace/flag_batch/src/13/IMG_6060.JPG",
+      "video": "/workspace/flag_batch/src/13/-1977000299442116916.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/13/IMG_6060.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/13/-1977000299442116916.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 44417,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_12_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_12_a5.png",
+      "video_info": {
+        "width": 464,
+        "height": 848,
+        "display_width": 464,
+        "display_height": 848,
+        "rotation": 0,
+        "duration": 12.967007,
+        "size": 2730121,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 1684349,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_12.mp4",
+      "url_path": "/?f=12",
+      "query": {
+        "f": "12"
+      },
+      "web_video_info": {
+        "width": 394,
+        "height": 720,
+        "duration": 12.978,
+        "size": 2106273,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 91599,
+        "faststart": true
+      },
+      "folder_name": "13",
+      "image_path": "/workspace/flag_batch/src/13/IMG_6060.JPG",
+      "video_path": "/workspace/flag_batch/src/13/-1977000299442116916.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=12"
+    },
+    {
+      "id": "13",
+      "number": 13,
+      "folder": "14",
+      "slug": "flag_13",
+      "image": "/workspace/flag_batch/src/14/IMG_6061.JPG",
+      "video": "/workspace/flag_batch/src/14/5529412978411603552.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/14/IMG_6061.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/14/5529412978411603552.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 33963,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_13_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_13_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 640,
+        "display_width": 352,
+        "display_height": 640,
+        "rotation": 0,
+        "duration": 48.133333,
+        "size": 4478515,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 744351,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_13.mp4",
+      "url_path": "/?f=13",
+      "query": {
+        "f": "13"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 640,
+        "duration": 48.133333,
+        "size": 4438422,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80451,
+        "faststart": true
+      },
+      "folder_name": "14",
+      "image_path": "/workspace/flag_batch/src/14/IMG_6061.JPG",
+      "video_path": "/workspace/flag_batch/src/14/5529412978411603552.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=13"
+    },
+    {
+      "id": "14",
+      "number": 14,
+      "folder": "15",
+      "slug": "flag_14",
+      "image": "/workspace/flag_batch/src/15/IMG_6063.JPG",
+      "video": "/workspace/flag_batch/src/15/-1678685975629106853.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/15/IMG_6063.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/15/-1678685975629106853.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 33147,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_14_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_14_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 640,
+        "display_width": 352,
+        "display_height": 640,
+        "rotation": 0,
+        "duration": 57.366667,
+        "size": 5324272,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 742489,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_14.mp4",
+      "url_path": "/?f=14",
+      "query": {
+        "f": "14"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 640,
+        "duration": 57.366667,
+        "size": 5278659,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 81172,
+        "faststart": true
+      },
+      "folder_name": "15",
+      "image_path": "/workspace/flag_batch/src/15/IMG_6063.JPG",
+      "video_path": "/workspace/flag_batch/src/15/-1678685975629106853.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=14"
+    },
+    {
+      "id": "15",
+      "number": 15,
+      "folder": "16",
+      "slug": "flag_15",
+      "image": "/workspace/flag_batch/src/16/IMG_6065.JPG",
+      "video": "/workspace/flag_batch/src/16/IMG_3909.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/16/IMG_6065.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/16/IMG_3909.mp4"
+      ],
+      "issues": [],
+      "notes": [
+        "Source image is split vertically: left half Slovakia, right half Greece. Preserved as supplied."
+      ],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 40281,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_15_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_15_a5.png",
+      "video_info": {
+        "width": 640,
+        "height": 360,
+        "display_width": 360,
+        "display_height": 640,
+        "rotation": -90,
+        "duration": 19.268333,
+        "size": 2811806,
+        "codec": "h264",
+        "profile": "Baseline",
+        "pix_fmt": "yuv420p",
+        "fps": "346800/11561",
+        "bit_rate": 1167430,
+        "color_transfer": "bt709",
+        "sar": null,
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_15.mp4",
+      "url_path": "/?f=15",
+      "query": {
+        "f": "15"
+      },
+      "web_video_info": {
+        "width": 360,
+        "height": 640,
+        "duration": 19.271,
+        "size": 1417874,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 96394,
+        "faststart": true
+      },
+      "folder_name": "16",
+      "image_path": "/workspace/flag_batch/src/16/IMG_6065.JPG",
+      "video_path": "/workspace/flag_batch/src/16/IMG_3909.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=15"
+    },
+    {
+      "id": "16",
+      "number": 16,
+      "folder": "17",
+      "slug": "flag_16",
+      "image": "/workspace/flag_batch/src/17/IMG_6068.JPG",
+      "video": "/workspace/flag_batch/src/17/-8353285895938118522.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/17/IMG_6068.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/17/-8353285895938118522.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 24575,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_16_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_16_a5.png",
+      "video_info": {
+        "width": 464,
+        "height": 848,
+        "display_width": 464,
+        "display_height": 848,
+        "rotation": 0,
+        "duration": 19.433333,
+        "size": 4076845,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "16770/583",
+        "bit_rate": 1678289,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_16.mp4",
+      "url_path": "/?f=16",
+      "query": {
+        "f": "16"
+      },
+      "web_video_info": {
+        "width": 394,
+        "height": 720,
+        "duration": 19.433333,
+        "size": 3195350,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 96754,
+        "faststart": true
+      },
+      "folder_name": "17",
+      "image_path": "/workspace/flag_batch/src/17/IMG_6068.JPG",
+      "video_path": "/workspace/flag_batch/src/17/-8353285895938118522.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=16"
+    },
+    {
+      "id": "17",
+      "number": 17,
+      "folder": "18",
+      "slug": "flag_17",
+      "image": "/workspace/flag_batch/src/18/IMG_6070.JPG",
+      "video": "/workspace/flag_batch/src/18/-5960041837169927148.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/18/IMG_6070.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/18/-5960041837169927148.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 15768,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_17_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_17_a5.png",
+      "video_info": {
+        "width": 640,
+        "height": 352,
+        "display_width": 640,
+        "display_height": 352,
+        "rotation": 0,
+        "duration": 92.933333,
+        "size": 8595718,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 739947,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_17.mp4",
+      "url_path": "/?f=17",
+      "query": {
+        "f": "17"
+      },
+      "web_video_info": {
+        "width": 640,
+        "height": 352,
+        "duration": 92.948,
+        "size": 5321923,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80347,
+        "faststart": true
+      },
+      "folder_name": "18",
+      "image_path": "/workspace/flag_batch/src/18/IMG_6070.JPG",
+      "video_path": "/workspace/flag_batch/src/18/-5960041837169927148.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=17"
+    },
+    {
+      "id": "18",
+      "number": 18,
+      "folder": "19",
+      "slug": "flag_18",
+      "image": "/workspace/flag_batch/src/19/IMG_6071.JPG",
+      "video": "/workspace/flag_batch/src/19/-357870974821232894.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/19/IMG_6071.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/19/-357870974821232894.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 17177,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_18_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_18_a5.png",
+      "video_info": {
+        "width": 352,
+        "height": 640,
+        "display_width": 352,
+        "display_height": 640,
+        "rotation": 0,
+        "duration": 64.766667,
+        "size": 5986519,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "47340/1943",
+        "bit_rate": 739456,
+        "color_transfer": "bt709",
+        "sar": "1:1",
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_18.mp4",
+      "url_path": "/?f=18",
+      "query": {
+        "f": "18"
+      },
+      "web_video_info": {
+        "width": 352,
+        "height": 640,
+        "duration": 64.736,
+        "size": 3914023,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80402,
+        "faststart": true
+      },
+      "folder_name": "19",
+      "image_path": "/workspace/flag_batch/src/19/IMG_6071.JPG",
+      "video_path": "/workspace/flag_batch/src/19/-357870974821232894.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=18"
+    },
+    {
+      "id": "19",
+      "number": 19,
+      "folder": "20",
+      "slug": "flag_19",
+      "image": "/workspace/flag_batch/src/20/IMG_6074.JPG",
+      "video": "/workspace/flag_batch/src/20/HBdayT.mov",
+      "image_candidates": [
+        "/workspace/flag_batch/src/20/IMG_6074.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/20/HBdayT.mov"
+      ],
+      "issues": [],
+      "notes": [
+        "Source HDR HLG converted to SDR BT.709."
+      ],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 24766,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_19_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_19_a5.png",
+      "video_info": {
+        "width": 1920,
+        "height": 1080,
+        "display_width": 1080,
+        "display_height": 1920,
+        "rotation": -90,
+        "duration": 92.17,
+        "size": 199445964,
+        "codec": "hevc",
+        "profile": "Main 10",
+        "pix_fmt": "yuv420p10le",
+        "fps": "1659000/55303",
+        "bit_rate": 17311139,
+        "color_transfer": "arib-std-b67",
+        "sar": null,
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_19.mp4",
+      "url_path": "/?f=19",
+      "query": {
+        "f": "19"
+      },
+      "web_video_info": {
+        "width": 404,
+        "height": 720,
+        "duration": 92.18,
+        "size": 6719977,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80728,
+        "faststart": true
+      },
+      "folder_name": "20",
+      "image_path": "/workspace/flag_batch/src/20/IMG_6074.JPG",
+      "video_path": "/workspace/flag_batch/src/20/HBdayT.mov",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=19"
+    },
+    {
+      "id": "20",
+      "number": 20,
+      "folder": "21",
+      "slug": "flag_20",
+      "image": "/workspace/flag_batch/src/21/IMG_6085.JPG",
+      "video": "/workspace/flag_batch/src/21/IMG_6336.mov",
+      "image_candidates": [
+        "/workspace/flag_batch/src/21/IMG_6085.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/21/IMG_6336.mov"
+      ],
+      "issues": [],
+      "notes": [
+        "Source has two similar audio tracks; retained the default first track."
+      ],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 44626,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_20_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_20_a5.png",
+      "video_info": {
+        "width": 3840,
+        "height": 2160,
+        "display_width": 2160,
+        "display_height": 3840,
+        "rotation": -90,
+        "duration": 110.0,
+        "size": 349071512,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "30/1",
+        "bit_rate": 25387019,
+        "color_transfer": "bt709",
+        "sar": null,
+        "audio_codec": "aac",
+        "audio_streams": 2
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_20.mp4",
+      "url_path": "/?f=20",
+      "query": {
+        "f": "20"
+      },
+      "web_video_info": {
+        "width": 404,
+        "height": 720,
+        "duration": 110.0,
+        "size": 4709019,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 80709,
+        "faststart": true
+      },
+      "folder_name": "21",
+      "image_path": "/workspace/flag_batch/src/21/IMG_6085.JPG",
+      "video_path": "/workspace/flag_batch/src/21/IMG_6336.mov",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=20"
+    },
+    {
+      "id": "21",
+      "number": 21,
+      "folder": "22",
+      "slug": "flag_21",
+      "image": "/workspace/flag_batch/src/22/IMG_6075.JPG",
+      "video": "/workspace/flag_batch/src/22/-5528081787741746771.mp4",
+      "image_candidates": [
+        "/workspace/flag_batch/src/22/IMG_6075.JPG"
+      ],
+      "video_candidates": [
+        "/workspace/flag_batch/src/22/-5528081787741746771.mp4"
+      ],
+      "issues": [],
+      "notes": [],
+      "image_info": {
+        "width": 1280,
+        "height": 902,
+        "stored_width": 1280,
+        "stored_height": 902,
+        "orientation": 1,
+        "aspect_ratio": 1.4191,
+        "size": 24010,
+        "effective_print_dpi": 155
+      },
+      "crop": {
+        "box": [
+          0.14,
+          0.0,
+          1279.86,
+          902.0
+        ],
+        "lost_fraction": 0.0002
+      },
+      "page_noqr": "/workspace/flag_batch/pages/flag_21_noqr.png",
+      "page": "/workspace/flag_batch/pages/flag_21_a5.png",
+      "video_info": {
+        "width": 720,
+        "height": 1280,
+        "display_width": 720,
+        "display_height": 1280,
+        "rotation": 0,
+        "duration": 42.858625,
+        "size": 17817524,
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "fps": "57847500/964153",
+        "bit_rate": 3325822,
+        "color_transfer": "bt709",
+        "sar": null,
+        "audio_codec": "aac",
+        "audio_streams": 1
+      },
+      "web_video": "/workspace/flag_batch/web/videos/flag_21.mp4",
+      "url_path": "/?f=21",
+      "query": {
+        "f": "21"
+      },
+      "web_video_info": {
+        "width": 404,
+        "height": 720,
+        "duration": 42.866667,
+        "size": 3653347,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "audio_bit_rate": 97164,
+        "faststart": true
+      },
+      "folder_name": "22",
+      "image_path": "/workspace/flag_batch/src/22/IMG_6075.JPG",
+      "video_path": "/workspace/flag_batch/src/22/-5528081787741746771.mp4",
+      "url": "https://tanya-taraban-2026.apps.grok.bot/?f=21"
+    }
+  ],
+  "total_web_video_bytes": 79167117,
+  "base_url": "https://tanya-taraban-2026.apps.grok.bot",
+  "pdf": "/workspace/flag_batch/flags_a5_all.pdf"
+}
